@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intro al DOM en JavaScript</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <div class="overlay"></div>
+    <section class="comentarios">
+
+
+        <h1>Escribe un comentario</h1>
+        <form class="formulario_comentario ">
+            <textarea name="comentario" id="comentario" placeholder=" "></textarea>
+            <label for="comentario">Comentario: </label>
+            <button type="button" onclick="ponerComentario()" class="boton">Enviar</button>
+        </form>
+        <h2>Comentarios</h2>
+        <section class="comentario_lista" id="comentario_lista">
+            <div class="comentario">
+                <p>Prueba de comentario</p>
+            </div>
+        </section>
+        <button onclick="borrarComentario()" class="boton">Borrar comentarios</button>
+</body>
+
+</html>
