@@ -12,8 +12,7 @@ function ponerComentario() {
 
     const hoy = fecha.toLocaleDateString("es-AR") + " - " + fecha.toLocaleTimeString("es-AR", {
         hour: "2-digit",
-        minute: "2-digit",
-        second: "2-digit"
+        minute: "2-digit"
     });
 
     let crearComentario = document.createElement("p");
