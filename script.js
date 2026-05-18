@@ -10,10 +10,14 @@ function ponerComentario() {
 
     const fecha = new Date();
 
-    const hoy = fecha + " : ";
+    const hoy = fecha.toLocaleDateString("es-AR") + " - " + fecha.toLocaleTimeString("es-AR", {
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit"
+    });
 
     let crearComentario = document.createElement("p");
-    crearComentario.textContent = hoy + obtenerComentario
+    crearComentario.textContent = hoy + " : " + obtenerComentario
 
     divComentario.appendChild(crearComentario);
     document.getElementById("comentario_lista").appendChild(divComentario);
